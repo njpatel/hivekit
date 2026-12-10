@@ -1,13 +1,15 @@
-# HiveKit [![Circle CI](https://circleci.com/gh/njpatel/hivekit.svg?style=svg)](https://circleci.com/gh/njpatel/hivekit)
+# HiveKit
 
-**NOTE**
+> [!IMPORTANT]
+> **Archived.** HiveKit stopped working when [Hive changed its API](https://github.com/njpatel/hivekit/issues/7). The setup instructions below are here for reference.
 
-**The Hive Home service has moved onto a new API for their devices, HiveKit will no longer work.**
+## Using Hive with Apple Home today
 
-**Please see [this issue](https://github.com/njpatel/hivekit/issues/7) for more details. Sorry for the inconvenience.**
+For supported thermostats, start with [Hive’s built-in Apple HomeKit integration](https://support.hivehome.com/portal/app/portlets/results/viewsolution.jsp?solutionid=240322121756750). You can control heating from Apple Home or Siri. For hot water, use the Hive app.
 
-**/NOTE**
+If you already run Home Assistant, add the [Hive integration](https://www.home-assistant.io/integrations/hive/) using the owner account with two-factor authentication enabled. Then use [HomeKit Bridge](https://www.home-assistant.io/integrations/homekit/) to share supported devices with Apple Home.
 
+## Original documentation
 
 HiveKit is a [HomeKit](https://developer.apple.com/homekit/) bridge to make the [Hive Active Heating](https://hivehome.com) system available as HomeKit accessories. This allows you to use your Hive with your iPhone, Apple Watch, and Siri.
 
